@@ -2,7 +2,7 @@ from pathlib import Path
 import os
 def readfileandfolder():
     # name = input("Enter the name of the file or folder: ")
-    path = Path('')
+    path = Path('') 
     items = list(path.rglob('*'))  # rglob() method is used to recursively search for files and directories in the specified path. The '*' wildcard is used to match all files and directories.
     for i, items in enumerate(items): # enumerate() function is used to loop through the items and get the index of each item. The index is stored in the variable i and the item is stored in the variable items.
         print(f"{i+1}: {items}") # f-string is used to format the output. The index and the item are printed in the format "index: item". 
