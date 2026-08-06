@@ -17,3 +17,14 @@ dist/
 
 # VS Code
 .vscode/
+
+# .gitignore
+notebooks/
+artifacts/train.csv
+artifacts/test.csv
+artifacts/raw.csv
+*.log
+__pycache__/
+*.pyc
+venv/
+.env
